@@ -1,0 +1,16 @@
+{
+  "name": "blockeye-arena-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor multiplayer WebSocket leve para BLOCKEYE ARENA I",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: blockeye-arena-server
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MAX_ROOMS
+        value: "4"
+      - key: MAX_PLAYERS_PER_ROOM
+        value: "16"
+      - key: TICK_RATE
+        value: "15"
